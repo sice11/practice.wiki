@@ -14,3 +14,4 @@ htmlのひな型の出し方
 </body>
 </html>
 ```
+![format_html](https://user-images.githubusercontent.com/61615289/82659213-49ad2200-9c63-11ea-8ace-710af2403afe.png)
