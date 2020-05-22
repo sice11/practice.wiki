@@ -14,10 +14,10 @@ htmlのひな型の出し方
 </body>
 </html>
 ```
-①
+①htmlファイル作成
 ![format_html](https://user-images.githubusercontent.com/61615289/82659213-49ad2200-9c63-11ea-8ace-710af2403afe.png)
-②
+②「!」を半角入力
 ![format_html2](https://user-images.githubusercontent.com/61615289/82659274-62b5d300-9c63-11ea-87ae-b7ba3f8ce687.png)
-③
+③「!」が有効になっている状態で、tabキーを入力
 ![format_html3](https://user-images.githubusercontent.com/61615289/82659324-7b25ed80-9c63-11ea-9fac-fd7250528c9e.png)
 
