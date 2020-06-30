@@ -31,6 +31,6 @@ ctrl + d<br>
 
 <h1>コードの比較</h1>
 ctrl + 比較対象のファイル<br>
-以下参考URL<br>
-https://haniwaman.com/vscode-diff/
+[参考URL](https://haniwaman.com/vscode-diff/)<br>
+
 
