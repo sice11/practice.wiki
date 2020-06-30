@@ -29,3 +29,8 @@ ctrl + d<br>
 なお、ctrl + d を繰り返し押しておくと、どんどん選択されていく。
 ![format_html](https://user-images.githubusercontent.com/61615289/83870811-d975c480-a769-11ea-99c5-ed8ad509da33.png)
 
+<h1>コードの比較</h1>
+ctrl + 比較対象のファイル<br>
+以下参考URL<br>
+https://haniwaman.com/vscode-diff/
+
